@@ -1,6 +1,4 @@
-#This is a work in progress!
-
-#code from last year's data analysis app was taken and edited to be optimized for this year's match scouting
+#code from last year's data analysis app was taken and edited to be optimized for this 2026's match scouting data analysis
 
 import pandas as pd
 import customtkinter
